@@ -56,7 +56,6 @@ TerangaBot/
 │   ├── core/           # Cœur du bot (Listener, Router, Connexion Baileys)
 │   ├── security/       # Modules de sécurité (Anti-Flood...)
 │   └── utils/          # Utilitaires (Logger...)
-├── auth_info_baileys/  # DOSSIER CRITIQUE : Contient votre session (ne pas partager)
 ├── logs/               # Fichiers de logs (erreurs, infos)
 ├── docker-compose.yml  # Configuration de déploiement Docker
 └── index.js            # Point d'entrée de l'application
@@ -70,5 +69,13 @@ TerangaBot/
 | :--- | :--- | :--- |
 | `!aide` | Affiche la liste des commandes disponibles. | Tout le monde |
 | `!tagall` | Mentionne tous les membres du groupe. | Admins seulement (à implémenter) |
+
+---
+
+## ⚠️ Avertissement (Disclaimer)
+
+**L'utilisation de ce bot se fait à vos propres risques.**
+
+WhatsApp interdit l'utilisation de bots ou de scripts automatisés non officiels dans ses conditions d'utilisation. L'utilisation de ce projet peut entraîner un bannissement temporaire ou définitif de votre compte WhatsApp(Numero. kone gaayi ndank rek niou dem  ).
 
 ---

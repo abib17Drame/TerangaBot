@@ -24,7 +24,7 @@ async function startBot() {
         if (qr) {
             logger.info("QR Code reçu ! Génération de l'image...");
             qrcode.generate(qr, { small: true });
-            console.log("\nSi le QR Code ne s'affiche pas, voici le code brut à copier dans un générateur : " + qr + "\n");
+            console.log("\nSi le QR Code ne s'affiche pas, voici le code brut à copier dans un générateur de code q : " + qr + "\n");
         }
 
         if (connection === 'close') {
@@ -46,7 +46,7 @@ async function startBot() {
             for (const msg of messages) {
                 const remoteJid = msg.key.remoteJid;
 
-                //Debug log (simplifié)
+                //Debug log
                 logger.info(`DEBUG: Message reçu de ${remoteJid}. fromMe=${msg.key.fromMe}`);
 
                 //On ignore les messages venant de nous-mêmes
