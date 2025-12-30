@@ -1,0 +1,10 @@
+services:
+  terangabot:
+    build: .
+    container_name: terangabot
+    restart: unless-stopped
+    volumes:
+      - ./auth_info_baileys:/app/auth_info_baileys
+      - ./logs:/app/logs
+    stdin_open: true 
+    tty: true
